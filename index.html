@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下班工具箱：免费在线工具，文件不上传</title>
+<meta name="description" content="24个免费在线工具：PDF合并压缩、图片压缩、证件照换底色、JSON格式化等。无需注册，文件全在浏览器本地处理，不上传服务器。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="#/" class="logo">下班工具箱</a>
+  <span class="badge">免费 · 无需注册 · 文件不上传</span>
+  <button id="globalSearchBtn" class="kbd-btn" type="button">搜索工具 Ctrl/⌘+K</button>
+</header>
+
+<div id="dropOverlay">松开鼠标，我帮你挑工具</div>
+
+<main id="homeView">
+  <section class="hero">
+    <h1>打工人和学生党，交文件前先来这里</h1>
+    <p>24 个免费工具，PDF、图片、文本、数据全搞定。所有处理都在你的浏览器里完成，文件不离开这台设备，没有水印，没有次数限制。</p>
+    <div class="searchwrap">
+      <input id="searchInput" type="search" placeholder="搜工具：比如 PDF合并、证件照、JSON…" autocomplete="off">
+      <div id="searchResults" class="search-results" hidden></div>
+    </div>
+    <div id="dropZone" class="dropzone">
+      把文件拖到这里，我自动推荐能用的工具
+      <span>支持 PDF、图片、Excel、CSV</span>
+    </div>
+    <div id="recommend" class="recommend" hidden></div>
+  </section>
+  <section id="toolSections"></section>
+</main>
+
+<main id="toolView" hidden>
+  <a href="#/" class="back">← 返回全部工具</a>
+  <h1 id="toolTitle"></h1>
+  <p id="toolDesc" class="muted"></p>
+  <div id="toolBody" class="tool-body"></div>
+  <p class="privacy">隐私说明：这个工具在你的浏览器本地运行，文件不会上传到任何服务器。</p>
+</main>
+
+<footer>
+  <p>下班工具箱 · 免费使用 · 文件不上传 · 无水印无次数限制</p>
+</footer>
+
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="app.js"></script>
+<script src="pdf-tools.js"></script>
+<script src="image-tools.js"></script>
+<script src="text-data-tools.js"></script>
+</body>
+</html>
